@@ -1,6 +1,6 @@
 module vaultwarden-entra-sync
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/Lukas-Nielsen/go-vaultwarden-admin v0.0.1
@@ -16,5 +16,5 @@ require (
 require (
 	github.com/go-resty/resty/v2 v2.16.5
 	github.com/google/uuid v1.6.0 // indirect
-	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 )
